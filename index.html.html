@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>С Новым Годом!</title>
+  <link rel="icon" type="image/png" href="icon.png?">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      min-height: 100vh;
+    }
+
+    h1 {
+      font-size: 48px;
+      font-weight: normal;
+      margin-top: 40px;
+      margin-bottom: 15px;
+    }
+
+    .subtitle {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .arrow {
+      font-size: 22px;
+      line-height: 1.1;
+      margin-bottom: 20px;
+      user-select: none;
+    }
+
+    .main-link {
+      color: #5ea8dc;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    .main-link:hover {
+      text-decoration: underline;
+    }
+
+    .secret-link {
+      position: fixed;
+      bottom: 10px;
+      left: 15px;
+      font-size: 11px;
+      color: #a0a0a0;
+      text-decoration: none;
+    }
+
+    .secret-link:hover {
+      color: #555555;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>привет, артём!</h1>
+  <div class="subtitle">нажимать сюда</div>
+  
+  <div class="arrow">
+    |<br>
+    |<br>
+    |<br>
+    |<br>
+    &#8744;
+  </div>
+
+  <!-- Ссылка на вторую страницу -->
+  <a href="page2.html" class="main-link">Secret Santa Gift</a>
+
+  <!-- Секретная ссылка в левом нижнем углу -->
+  <a href="tree.html" class="secret-link">Real Secret Santa Gift</a>
+
+</body>
+</html>
